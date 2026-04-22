@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:modelhandling/Screen/student_screen.dart';
+import 'package:modelhandling/Screen/chat_screen.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 void main() async {
@@ -22,7 +22,7 @@ class MyApp extends StatelessWidget {
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
 
-      home: StudentPage(),
+      home:ChatPage(username: 'cherryl',),
     );
   }
 }
